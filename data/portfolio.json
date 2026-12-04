@@ -1,0 +1,324 @@
+{
+  "profile": {
+    "name": "Mayur Bhope",
+    "monogram": "MB",
+    "role": "Full-Stack & AI Software Engineer",
+    "tagline": "Building responsive React & TypeScript interfaces, high-throughput FastAPI backends, and production RAG & agentic AI systems.",
+    "availability": "Open to Full-Stack, Backend & AI Engineering Roles",
+    "location": "Pune, Maharashtra, India",
+    "email": "bhopemayur@gmail.com",
+    "phone": "+91-7020801942",
+    "resumeUrl": "assets/Mayur_Bhope_Resume.pdf",
+    "summary": "Software Engineer specializing in end-to-end web applications, production REST APIs, and applied Generative AI systems. Experienced in shipping React/TypeScript frontends paired with FastAPI/Python microservices, Retrieval-Augmented Generation (RAG) pipelines, and multi-tool LLM workflows with strict schema validation and sub-100ms API latency.",
+    "highlights": [
+      {
+        "value": "Sub-100ms",
+        "label": "Production FastAPI & UI Latency"
+      },
+      {
+        "value": "+35%",
+        "label": "RAG Context Relevance Lift"
+      },
+      {
+        "value": "-45%",
+        "label": "LLM Token Overhead Reduction"
+      },
+      {
+        "value": "40%",
+        "label": "Faster SQL Query Retrieval"
+      }
+    ]
+  },
+  "socialLinks": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "github.com/MayurJr",
+      "url": "https://github.com/MayurJr",
+      "icon": "github",
+      "external": true
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "linkedin.com/in/mayur-bhope-69b376149",
+      "url": "https://www.linkedin.com/in/mayur-bhope-69b376149",
+      "icon": "linkedin",
+      "external": true
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "bhopemayur@gmail.com",
+      "url": "mailto:bhopemayur@gmail.com",
+      "icon": "mail",
+      "external": false
+    },
+    {
+      "id": "phone",
+      "label": "Phone",
+      "handle": "+91-7020801942",
+      "url": "tel:+917020801942",
+      "icon": "phone",
+      "external": false
+    },
+    {
+      "id": "resume",
+      "label": "Resume PDF",
+      "handle": "Download CV (1-Page PDF)",
+      "url": "assets/Mayur_Bhope_Resume.pdf",
+      "icon": "file-text",
+      "download": "Mayur_Bhope_Resume.pdf",
+      "external": true
+    }
+  ],
+  "experience": [
+    {
+      "company": "Yodaplus",
+      "role": "Software Engineer (Full-Stack & AI Systems)",
+      "period": "Sep 2025 – Present",
+      "type": "Full-Time",
+      "summary": "Owning end-to-end delivery of full-stack product features, scalable REST APIs, and production RAG/agentic AI infrastructure.",
+      "bullets": [
+        "Architected and deployed full-stack product features and scalable FastAPI model-serving infrastructure using React, TypeScript, and Python, delivering production REST APIs with sub-100ms response latencies.",
+        "Engineered and optimized document chunking, semantic indexing, and vector retrieval pipelines for enterprise RAG workflows, improving context relevance by 35% and mitigating hallucinations.",
+        "Strengthened production reliability by implementing strict JSON schema validation, automated retry logic, and defensive guardrails, systematically debugging failure modes across agentic endpoints.",
+        "Built interactive data visualization and diagnostics tools alongside PostgreSQL schema and indexing optimizations for high-concurrency workloads."
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "Python",
+        "PostgreSQL",
+        "RAG & Vector Search",
+        "LLM APIs",
+        "Docker"
+      ]
+    },
+    {
+      "company": "Jio Platforms Ltd",
+      "role": "Python & Full-Stack Developer Intern",
+      "period": "Feb 2024 – Jul 2024",
+      "type": "Internship",
+      "summary": "Built conversational AI microservices, computer vision pipelines, and SQL-backed internal diagnostic tooling.",
+      "bullets": [
+        "Developed and deployed LLM-powered conversational interfaces and diagnostic web utilities using JavaScript, React, Python, PyTorch, and TensorFlow with iterative prompt and response-quality tuning.",
+        "Built and fine-tuned YOLO-based deep learning models for real-time object detection, optimizing data curation, preprocessing, and augmentation pipelines.",
+        "Automated Python and relational SQL workflows (PostgreSQL, MySQL), tuning slow queries and schema structures to cut analytical data retrieval latency by 40%."
+      ],
+      "stack": [
+        "Python",
+        "JavaScript",
+        "React",
+        "PyTorch",
+        "TensorFlow",
+        "YOLO",
+        "PostgreSQL",
+        "MySQL"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "docbot",
+      "title": "DocBot",
+      "subtitle": "Full-Stack Document Intelligence & RAG Platform",
+      "category": "Full-Stack & APIs",
+      "tags": ["ai", "fullstack"],
+      "impact": "Grounded multi-format document Q&A with retrieval evaluation and defensive guardrails.",
+      "description": "End-to-end document intelligence platform pairing a responsive React and TypeScript interface with a Python, PyTorch, and FastAPI backend for context-grounded retrieval.",
+      "highlights": [
+        "Implemented semantic document chunking, dense vector retrieval, and citation grounding to prevent hallucinations.",
+        "Built interactive document management dashboards, query diagnostics, and real-time response streaming.",
+        "Added automated retrieval evaluation checks and strict input/output validation guardrails."
+      ],
+      "architecture": [
+        "React + TypeScript UI",
+        "FastAPI REST & Streaming",
+        "Chunking & Embeddings",
+        "PyTorch Retrieval + Guardrails"
+      ],
+      "stack": ["React", "TypeScript", "FastAPI", "Python", "PyTorch", "RAG"],
+      "githubUrl": "https://github.com/MayurJr?tab=repositories",
+      "liveUrl": ""
+    },
+    {
+      "id": "research-agent-harness",
+      "title": "Research Agent Harness",
+      "subtitle": "Multi-Tool Autonomous Research & Observability Engine",
+      "category": "AI & Agents",
+      "tags": ["ai"],
+      "impact": "45% reduction in LLM token overhead via smart chunking across a 6-tool pipeline.",
+      "description": "Modular 6-tool autonomous research pipeline orchestrating multiple LLM providers with custom per-tool prompts, smart payload chunking, and telemetry diagnostics.",
+      "highlights": [
+        "Coordinated multi-provider LLM APIs with specialized per-tool system prompts and structured tool execution.",
+        "Designed algorithmic smart chunking to condense raw scraped web data (Tavily), cutting token overhead by 45%.",
+        "Built real-time logging and failure-mode diagnostics for auditable multi-step reasoning runs."
+      ],
+      "architecture": [
+        "Task Planner",
+        "6-Tool Router",
+        "Smart Chunking Filter",
+        "Multi-LLM Orchestrator"
+      ],
+      "stack": ["Python", "Multi-LLM SDKs", "Tavily API", "Tool Calling", "Observability"],
+      "githubUrl": "https://github.com/MayurJr?tab=repositories",
+      "liveUrl": ""
+    },
+    {
+      "id": "knowledge-worker",
+      "title": "LLM-Powered Knowledge Worker",
+      "subtitle": "Authenticated OAuth 2.0 Tool-Use Assistant",
+      "category": "AI & Agents",
+      "tags": ["ai", "fullstack"],
+      "impact": "Reliable multi-step scheduling & email automation over authenticated REST APIs.",
+      "description": "Autonomous AI assistant connecting Gmail, Google Calendar, and travel REST APIs via OAuth 2.0 flows, structured LLM tool calling, and schema validation.",
+      "highlights": [
+        "Integrated external REST APIs using authenticated OAuth 2.0 flows for secure token-scoped operations.",
+        "Enforced strict JSON schema validation, idempotent execution checks, and retry policies for multi-step workflows.",
+        "Added structured execution audit logging to trace tool invocations and recover cleanly from API edge cases."
+      ],
+      "architecture": [
+        "LLM Tool Caller",
+        "Schema Validator",
+        "OAuth 2.0 API Gateway",
+        "Gmail / Calendar / Travel APIs"
+      ],
+      "stack": ["Python", "OAuth 2.0", "Structured Outputs", "REST APIs", "JSON Schema"],
+      "githubUrl": "https://github.com/MayurJr?tab=repositories",
+      "liveUrl": ""
+    },
+    {
+      "id": "cifar10-service",
+      "title": "CIFAR-10 Classification Service",
+      "subtitle": "Full-Stack ML Inference & Analytics Dashboard",
+      "category": "ML & Vision",
+      "tags": ["ml", "fullstack"],
+      "impact": "End-to-end model training, EDA, and REST API inference serving via Flask.",
+      "description": "Production-ready image classification web application built with TensorFlow, scikit-learn, Flask, and SQL for interactive predictions and performance monitoring.",
+      "highlights": [
+        "Executed thorough exploratory data analysis (EDA), feature scaling, and confusion-matrix evaluation.",
+        "Exposed real-time image inference through a validated Flask REST API with clean error handling.",
+        "Built a responsive analytics view tracking classification confidence and model evaluation metrics."
+      ],
+      "architecture": [
+        "Web Upload UI",
+        "Flask REST API",
+        "TensorFlow CNN Model",
+        "SQL Metrics Store"
+      ],
+      "stack": ["TensorFlow", "scikit-learn", "Flask", "JavaScript", "SQL"],
+      "githubUrl": "https://github.com/MayurJr?tab=repositories",
+      "liveUrl": ""
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend & UI Engineering",
+      "icon": "layout",
+      "items": [
+        "React",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "HTML5 & CSS3",
+        "State Management",
+        "Responsive Design",
+        "Accessibility (WCAG)",
+        "Data Visualization",
+        "Vite"
+      ]
+    },
+    {
+      "category": "Backend, APIs & Security",
+      "icon": "server",
+      "items": [
+        "Python (Advanced)",
+        "FastAPI",
+        "Flask",
+        "Node.js",
+        "RESTful APIs",
+        "AsyncIO",
+        "Webhooks",
+        "OAuth 2.0",
+        "Schema Validation & Retry Logic"
+      ]
+    },
+    {
+      "category": "AI, LLMs & Machine Learning",
+      "icon": "cpu",
+      "items": [
+        "LLM APIs (Claude, Gemini, GPT-4)",
+        "RAG & Vector Stores",
+        "Agentic Tool Calling",
+        "Prompt Engineering (ReAct / CoT)",
+        "MCP Integration Concepts",
+        "PyTorch",
+        "TensorFlow",
+        "Hugging Face",
+        "YOLO & scikit-learn"
+      ]
+    },
+    {
+      "category": "Databases, Cloud & DevOps",
+      "icon": "database",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "Query Optimization & Indexing",
+        "Git & CI/CD",
+        "Docker",
+        "Linux / Bash",
+        "AWS (EC2, S3, IAM)",
+        "GCP Exposure",
+        "Automated Testing"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "PG Diploma in Artificial Intelligence (PG-DAI)",
+      "institution": "C-DAC Guwahati",
+      "score": "81.0%",
+      "year": "Aug 2025"
+    },
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "institution": "Mumbai University",
+      "score": "CGPA: 7.99 / 10",
+      "year": "Aug 2024"
+    },
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "institution": "Pune University",
+      "score": "CGPA: 9.24 / 10",
+      "year": "Oct 2022"
+    }
+  ],
+  "research": {
+    "title": "IoT Data Compression in Cloud Computing",
+    "authors": "Mayur Bhope, Bhavesh Gawade",
+    "venue": "International Journal of Research Publication and Reviews (IJRPR)",
+    "citation": "Vol. 5, Issue 6, pp. 3346–3351 · June 2024",
+    "summary": "Peer-reviewed publication investigating algorithmic data compression strategies for low-latency IoT telemetry transmission and cloud storage efficiency.",
+    "url": ""
+  },
+  "certifications": [
+    {
+      "name": "BCG Generative AI Job Simulation",
+      "issuer": "Boston Consulting Group (Forage)"
+    },
+    {
+      "name": "Generative AI for Decision-Making",
+      "issuer": "IIM Mumbai"
+    },
+    {
+      "name": "Google Data Analytics Professional Certificate",
+      "issuer": "Google"
+    },
+    {
+      "name": "Database Management Systems (DBMS)",
+      "issuer": "NPTEL"
+    }
+  ]
+}
