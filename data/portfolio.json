@@ -7,7 +7,6 @@
     "availability": "Open to Full-Stack, Backend & AI Engineering Roles",
     "location": "Pune, Maharashtra, India",
     "email": "bhopemayur@gmail.com",
-    "phone": "+91-7020801942",
     "resumeUrl": "assets/Mayur_Bhope_Resume.pdf",
     "summary": "Software Engineer specializing in end-to-end web applications, production REST APIs, and applied Generative AI systems. Experienced in shipping React/TypeScript frontends paired with FastAPI/Python microservices, Retrieval-Augmented Generation (RAG) pipelines, and multi-tool LLM workflows with strict schema validation and sub-100ms API latency.",
     "highlights": [
@@ -55,20 +54,11 @@
       "external": false
     },
     {
-      "id": "phone",
-      "label": "Phone",
-      "handle": "+91-7020801942",
-      "url": "tel:+917020801942",
-      "icon": "phone",
-      "external": false
-    },
-    {
       "id": "resume",
       "label": "Resume PDF",
-      "handle": "Download CV (1-Page PDF)",
+      "handle": "View 1-Page PDF (New Tab)",
       "url": "assets/Mayur_Bhope_Resume.pdf",
       "icon": "file-text",
-      "download": "Mayur_Bhope_Resume.pdf",
       "external": true
     }
   ],

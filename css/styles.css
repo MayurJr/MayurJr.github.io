@@ -1102,6 +1102,10 @@ ul {
   background: var(--bg-pill);
 }
 
+.contact-tile-wide {
+  grid-column: 1 / -1;
+}
+
 .contact-tile-icon {
   display: grid;
   place-items: center;

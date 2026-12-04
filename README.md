@@ -24,7 +24,7 @@ MayurJr.github.io/
 
 Edit [`data/portfolio.json`](data/portfolio.json) to update any section or wire additional icon links:
 
-- **Profile & Social Icons (`socialLinks`)**: Update GitHub, LinkedIn, Email, Phone, or Resume URLs — or add new entries using supported icon keys (`github`, `linkedin`, `mail`, `phone`, `file-text`, `external`).
+- **Profile & Social Icons (`socialLinks`)**: Update GitHub, LinkedIn, Email, or Resume URLs — or add new entries using supported icon keys (`github`, `linkedin`, `mail`, `phone`, `file-text`, `external`).
 - **Project Repo / Demo Icons (`projects`)**: Replace the default `githubUrl` (`https://github.com/MayurJr?tab=repositories`) with specific repository URLs, and add a `liveUrl` to automatically show a Live Demo icon button on that project card.
 - **Research Paper URL (`research.url`)**: Paste your IJRPR paper URL or DOI to automatically display a **Read Paper** button inside the Research card.
 - **Resume PDF**: Replace `assets/Mayur_Bhope_Resume.pdf` whenever you update your general CV.
